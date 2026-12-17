@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:21:51Z",
+  "generated_at": "2026-12-17T09:25:35Z",
   "installation_id": "7b44253a-d983-4a40-9994-d37844a4300b",
   "integrity_flags": [],
-  "log_head_hash": "d75d185b357c11ae4ab2cf021506f7bdf039ea69090ad35d997aed5bbf3e93b6",
-  "log_head_seq": 108,
-  "previous_commit": "3da6b74c066842b43e37069b44fd8c59409238e7",
-  "previous_snapshot_hash": "0f9a3dbf8b60918494e4e23542dba8f8105d358d7d8202d13b2f3f3e17cf3edf",
+  "log_head_hash": "133e0688d8a756cdffc606d0418b1b74a387f3e75a3733acf39fa5db9fdb3112",
+  "log_head_seq": 118,
+  "previous_commit": "503c46ecb4af1aa38b232ac305efd9b3963a810c",
+  "previous_snapshot_hash": "1cf64f7084598b4e36bd4b3d6aeb7593470e1ea322f582eba9800012d36c4ca8",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c235a829-7f9b-4295-a22a-d4cdfb73ea9c",
+  "snapshot_id": "26d76144-e833-46af-a6fc-953053f209e1",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T08:11:36Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T09:22:05Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -685,7 +689,7 @@
           },
           {
             "activity_id": "m5-predict-str-repr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -704,7 +708,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m5-dunder-methods"
       },
       {
@@ -818,7 +825,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 397
+    "xp_total": 407
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
