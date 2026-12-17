@@ -3,6 +3,9 @@ class Item:
         self.title = title
         self.author = author
 
+    def borrow(self):
+        return True
+
     def describe(self):
         return f"{self.title} by {self.author}"
 
